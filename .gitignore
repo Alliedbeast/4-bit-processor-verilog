@@ -1,0 +1,11 @@
+# Verilog simulation outputs
+build/
+*.vvp
+*.vcd
+*.log
+*.out
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
